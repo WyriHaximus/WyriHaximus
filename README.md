@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [[mammatus] Add support for PDB&#39;s](https://github.com/MammatusPHP/helm-charts/pull/51) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (today)
 - [`Intel` should listen on `Kernel` not `Initialize`](https://github.com/MammatusPHP/app/pull/101) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 days ago)
 - [gracefully handle no code coverage drivers](https://github.com/WyriHaximus/Makefiles/pull/356) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [Show intel about the environment before bootup](https://github.com/MammatusPHP/app/pull/100) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 days ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Fix `Renovate` `constraints.php` to match `composer.json`&#39;s `PHP` version constraint instead of `null`](https://github.com/WyriHaximus/Makefiles/pull/348) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 - [Add `yaml`, `json5`, and `yml` to `Vale`](https://github.com/WyriHaximus/Makefiles/pull/347) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 - [When adding vale comments to `README.md` license also make sure we did it to `etc/README.md.twig`](https://github.com/WyriHaximus/Makefiles/pull/346) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
-- [Set `config.platform.php` in `composer.json` to the current PHP version from require with patch `13`](https://github.com/WyriHaximus/Makefiles/pull/345) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 
 ---
 
