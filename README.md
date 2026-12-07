@@ -10,13 +10,13 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
-- [WyriHaximus/reactphp-awaitable-observable](https://github.com/WyriHaximus/reactphp-awaitable-observable) (1 day ago)
-- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (2 days ago)
-- [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (2 days ago)
-- [MammatusPHP/healthz-vhost](https://github.com/MammatusPHP/healthz-vhost) (4 days ago)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 day ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
+- [WyriHaximus/reactphp-awaitable-observable](https://github.com/WyriHaximus/reactphp-awaitable-observable) (2 days ago)
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (3 days ago)
+- [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (3 days ago)
+- [MammatusPHP/healthz-vhost](https://github.com/MammatusPHP/healthz-vhost) (5 days ago)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 week ago)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 week ago)
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) (1 week ago)
@@ -75,7 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 2 days ago) - 🌯 PHPStan rules wrapper
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 3 days ago) - 🌯 PHPStan rules wrapper
 - [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) ([v0.6.0-beta.1](https://github.com/jakubkulhan/bunny/releases/tag/v0.6.0-beta.1), 1 week ago) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.1](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.1), 1 week ago) - Makefile building blocks
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.3](https://github.com/MammatusPHP/app/releases/tag/0.1.3), 1 week ago) - 
@@ -93,8 +93,8 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
-- [Improve wording regarding `make` and `Docker`](https://github.com/WyriHaximus/Makefiles/pull/357) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (4 days ago)
-- [Initial Pass](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/1) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (5 days ago)
+- [Improve wording regarding `make` and `Docker`](https://github.com/WyriHaximus/Makefiles/pull/357) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (5 days ago)
+- [Initial Pass](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/1) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (6 days ago)
 - [[mammatus] Add support for PDB&#39;s](https://github.com/MammatusPHP/helm-charts/pull/51) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
 - [`Intel` should listen on `Kernel` not `Initialize`](https://github.com/MammatusPHP/app/pull/101) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (1 week ago)
 - [gracefully handle no code coverage drivers](https://github.com/WyriHaximus/Makefiles/pull/356) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
@@ -104,14 +104,14 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [[0.6.x] Bump `WyriHaximus/github-action-composer-php-versions-in-range` to v2](https://github.com/jakubkulhan/bunny/pull/244) on [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) (1 week ago)
 - [Get Renovate to update Documentation images](https://github.com/WyriHaximus/Makefiles/pull/352) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 - [Add support for passing in specific environment vars at job level](https://github.com/WyriHaximus/Makefiles/pull/351) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
-- [Improve resilience](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range/pull/95) on [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (1 week ago)
+- [Improve resilience](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range/pull/95) on [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (2 weeks ago)
 - [Fix `Renovate` `constraints.php` to match `composer.json`&#39;s `PHP` version constraint instead of `null`](https://github.com/WyriHaximus/Makefiles/pull/348) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 weeks ago)
 
 ---
 
 #### ⭐ Recent Stars
 
-- [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (2 days ago)
+- [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (3 days ago)
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. (1 week ago)
 - [PHPWatch/PHP-Symbols](https://github.com/PHPWatch/PHP-Symbols) - PHP Symbol data, automatically dumped, sorted, filtered, and saved to individual files across PHP 5.3 and later (1 week ago)
 - [phpstan/tally](https://github.com/phpstan/tally) - PHP benchmarking framework that doesn&#39;t care about wall-clock time or how fast your CPU is. (3 weeks ago)
