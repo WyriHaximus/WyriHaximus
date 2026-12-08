@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Behavior matching for `react-awaitable-observable`](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/5) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (today)
 - [Add `Vale` `CurlyQuotes` annotation comments to `MIT` license block in `README.md` and `etc/README.md.twig`](https://github.com/WyriHaximus/Makefiles/pull/360) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
 - [Improve wording regarding `make` and `Docker`](https://github.com/WyriHaximus/Makefiles/pull/357) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (6 days ago)
 - [Initial Pass](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/1) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (1 week ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [[0.6.x] Bump `WyriHaximus/github-action-composer-php-versions-in-range` to v2](https://github.com/jakubkulhan/bunny/pull/244) on [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) (1 week ago)
 - [Get Renovate to update Documentation images](https://github.com/WyriHaximus/Makefiles/pull/352) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 - [Add support for passing in specific environment vars at job level](https://github.com/WyriHaximus/Makefiles/pull/351) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
-- [Improve resilience](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range/pull/95) on [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (2 weeks ago)
 
 ---
 
