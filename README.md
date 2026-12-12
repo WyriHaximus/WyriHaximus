@@ -10,16 +10,16 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
-- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 day ago)
-- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (1 day ago)
-- [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) (2 days ago)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (2 days ago)
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (3 days ago)
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (3 days ago)
-- [WyriHaximus/reactphp-awaitable-observable](https://github.com/WyriHaximus/reactphp-awaitable-observable) (3 days ago)
-- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (4 days ago)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (4 days ago)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
+- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (2 days ago)
+- [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) (3 days ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (3 days ago)
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (4 days ago)
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (4 days ago)
+- [WyriHaximus/reactphp-awaitable-observable](https://github.com/WyriHaximus/reactphp-awaitable-observable) (4 days ago)
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (5 days ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (5 days ago)
 - [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (1 week ago)
 - [MammatusPHP/healthz-vhost](https://github.com/MammatusPHP/healthz-vhost) (1 week ago)
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 weeks ago)
@@ -75,12 +75,12 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 2 days ago) - StructArmed preset for Mammatus
-- [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 2 days ago) - ReactPHP extension for PHPStan
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.9.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.9.0), 3 days ago) - 
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) ([4.6.0](https://github.com/WyriHaximus/php-coding-standard/releases/tag/4.6.0), 3 days ago) - PHP Coding Standard
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.8.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.8.0), 3 days ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.2](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.2), 4 days ago) - Makefile building blocks
+- [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 3 days ago) - StructArmed preset for Mammatus
+- [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 3 days ago) - ReactPHP extension for PHPStan
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.9.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.9.0), 4 days ago) - 
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) ([4.6.0](https://github.com/WyriHaximus/php-coding-standard/releases/tag/4.6.0), 4 days ago) - PHP Coding Standard
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.8.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.8.0), 4 days ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.2](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.2), 5 days ago) - Makefile building blocks
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 1 week ago) - 🌯 PHPStan rules wrapper
 - [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) ([v0.6.0-beta.1](https://github.com/jakubkulhan/bunny/releases/tag/v0.6.0-beta.1), 1 week ago) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.3](https://github.com/MammatusPHP/app/releases/tag/0.1.3), 2 weeks ago) - 
@@ -93,11 +93,11 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
-- [[3.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/291) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (1 day ago)
-- [[1.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/290) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (1 day ago)
-- [Initial set up](https://github.com/MammatusPHP/structarmed/pull/1) on [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) (2 days ago)
-- [Behavior matching for `react-awaitable-observable`](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/5) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (3 days ago)
-- [Add `Vale` `CurlyQuotes` annotation comments to `MIT` license block in `README.md` and `etc/README.md.twig`](https://github.com/WyriHaximus/Makefiles/pull/360) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (4 days ago)
+- [[3.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/291) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (2 days ago)
+- [[1.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/290) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (2 days ago)
+- [Initial set up](https://github.com/MammatusPHP/structarmed/pull/1) on [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) (3 days ago)
+- [Behavior matching for `react-awaitable-observable`](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/5) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (4 days ago)
+- [Add `Vale` `CurlyQuotes` annotation comments to `MIT` license block in `README.md` and `etc/README.md.twig`](https://github.com/WyriHaximus/Makefiles/pull/360) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (5 days ago)
 - [Improve wording regarding `make` and `Docker`](https://github.com/WyriHaximus/Makefiles/pull/357) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 - [Initial Pass](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/1) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (1 week ago)
 - [[mammatus] Add support for PDB&#39;s](https://github.com/MammatusPHP/helm-charts/pull/51) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
@@ -111,12 +111,12 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### ⭐ Recent Stars
 
-- [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (2 days ago)
-- [nguyenthuan2412/native-playwright](https://github.com/nguyenthuan2412/native-playwright) - Playwright for PHP without Node.js: a native extension that drives Chromium over CDP. Full Locator/expect() API, Swoole coroutines, PHP 8.1–8.6. Install with PIE or PECL. (2 days ago)
-- [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (4 days ago)
+- [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (3 days ago)
+- [nguyenthuan2412/native-playwright](https://github.com/nguyenthuan2412/native-playwright) - Playwright for PHP without Node.js: a native extension that drives Chromium over CDP. Full Locator/expect() API, Swoole coroutines, PHP 8.1–8.6. Install with PIE or PECL. (3 days ago)
+- [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (5 days ago)
 - [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (1 week ago)
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. (1 week ago)
-- [PHPWatch/PHP-Symbols](https://github.com/PHPWatch/PHP-Symbols) - PHP Symbol data, automatically dumped, sorted, filtered, and saved to individual files across PHP 5.3 and later (1 week ago)
+- [PHPWatch/PHP-Symbols](https://github.com/PHPWatch/PHP-Symbols) - PHP Symbol data, automatically dumped, sorted, filtered, and saved to individual files across PHP 5.3 and later (2 weeks ago)
 - [phpstan/tally](https://github.com/phpstan/tally) - PHP benchmarking framework that doesn&#39;t care about wall-clock time or how fast your CPU is. (3 weeks ago)
 - [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. (1 month ago)
 - [LiangYuxuan/wow-casc-dbc](https://github.com/LiangYuxuan/wow-casc-dbc) - Node.js tool to fetch World of Warcraft data files from CASC and parse DBC/DB2 files. (1 month ago)
