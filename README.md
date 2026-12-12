@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [[4.x] Fix memory leak when calling `async()` from event loop callbacks](https://github.com/reactphp/async/pull/104) on [reactphp/async](https://github.com/reactphp/async) (today)
 - [Switch to node 24](https://github.com/WyriHaximusNet/docker-github-action-runner/pull/63) on [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (today)
 - [Update `WyriHaximus/github-action-oci-image-supported-platforms` to `v1.0.0`](https://github.com/WyriHaximusNet/docker-github-action-runner/pull/62) on [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (today)
 - [[3.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/291) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (2 days ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [[mammatus] Add support for PDB&#39;s](https://github.com/MammatusPHP/helm-charts/pull/51) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
 - [`Intel` should listen on `Kernel` not `Initialize`](https://github.com/MammatusPHP/app/pull/101) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 weeks ago)
 - [gracefully handle no code coverage drivers](https://github.com/WyriHaximus/Makefiles/pull/356) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 weeks ago)
-- [Show intel about the environment before bootup](https://github.com/MammatusPHP/app/pull/100) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 weeks ago)
 
 ---
 
