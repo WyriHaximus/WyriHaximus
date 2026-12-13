@@ -75,11 +75,11 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.9.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.9.0), today) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 - [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 4 days ago) - StructArmed preset for Mammatus
 - [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 4 days ago) - ReactPHP extension for PHPStan
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.9.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.9.0), 5 days ago) - 
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) ([4.6.0](https://github.com/WyriHaximus/php-coding-standard/releases/tag/4.6.0), 5 days ago) - PHP Coding Standard
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.8.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.8.0), 5 days ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.2](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.2), 6 days ago) - Makefile building blocks
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 1 week ago) - 🌯 PHPStan rules wrapper
 - [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) ([v0.6.0-beta.1](https://github.com/jakubkulhan/bunny/releases/tag/v0.6.0-beta.1), 2 weeks ago) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
