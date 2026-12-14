@@ -11,13 +11,13 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 #### 💻 Check out what I'm currently working on
 
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (today)
+- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (today)
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (today)
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (1 day ago)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (1 day ago)
 - [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (2 days ago)
-- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (4 days ago)
 - [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) (5 days ago)
 - [WyriHaximus/reactphp-awaitable-observable](https://github.com/WyriHaximus/reactphp-awaitable-observable) (6 days ago)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (6 days ago)
@@ -75,6 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.1](https://github.com/MammatusPHP/queue/releases/tag/0.1.1), today) - 
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), today) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.3](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.3), today) - Makefile building blocks
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), today) - 
@@ -87,7 +88,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 1 week ago) - 🌯 PHPStan rules wrapper
 - [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) ([v0.6.0-beta.1](https://github.com/jakubkulhan/bunny/releases/tag/v0.6.0-beta.1), 2 weeks ago) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.4](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.4), 2 weeks ago) - Shared GitHub Actions Workflows
-- [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) ([v2.2.0](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range/releases/tag/v2.2.0), 2 weeks ago) - GitHub Action that gets the PHP versions in range from composer.json
 
 ---
 
@@ -111,6 +111,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### ⭐ Recent Stars
 
+- [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop (today)
 - [ecosyste-ms/dashboards](https://github.com/ecosyste-ms/dashboards) - A web application to visualize and manage open source project data from the Ecosyste.ms API. (1 day ago)
 - [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (5 days ago)
 - [nguyenthuan2412/native-playwright](https://github.com/nguyenthuan2412/native-playwright) - Playwright for PHP without Node.js: a native extension that drives Chromium over CDP. Full Locator/expect() API, Swoole coroutines, PHP 8.1–8.6. Install with PIE or PECL. (5 days ago)
@@ -123,7 +124,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [LiangYuxuan/wow-casc-dbc](https://github.com/LiangYuxuan/wow-casc-dbc) - Node.js tool to fetch World of Warcraft data files from CASC and parse DBC/DB2 files. (1 month ago)
 - [boundwize/structarmed](https://github.com/boundwize/structarmed) - 🛡️ Ultra-fast configurable PHP architecture guards — define your layers and rules, then keep them enforced (1 month ago)
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (1 month ago)
-- [wildekek/ha-see-a-satellite](https://github.com/wildekek/ha-see-a-satellite) - See A Satellite Tonight for Home Assistant: naked-eye satellite pass predictions (HACS) (2 months ago)
 
 ---
 
