@@ -75,19 +75,19 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), today) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.3](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.3), today) - Makefile building blocks
+- [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), today) - 
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/14.10.0), 1 day ago) - 
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.10.0), 1 day ago) - 
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.9.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.9.0), 1 day ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 - [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 5 days ago) - StructArmed preset for Mammatus
 - [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 5 days ago) - ReactPHP extension for PHPStan
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) ([4.6.0](https://github.com/WyriHaximus/php-coding-standard/releases/tag/4.6.0), 6 days ago) - PHP Coding Standard
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.2](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.2), 1 week ago) - Makefile building blocks
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 1 week ago) - 🌯 PHPStan rules wrapper
 - [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) ([v0.6.0-beta.1](https://github.com/jakubkulhan/bunny/releases/tag/v0.6.0-beta.1), 2 weeks ago) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
-- [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.3](https://github.com/MammatusPHP/app/releases/tag/0.1.3), 2 weeks ago) - 
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.4](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.4), 2 weeks ago) - Shared GitHub Actions Workflows
 - [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) ([v2.2.0](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range/releases/tag/v2.2.0), 2 weeks ago) - GitHub Action that gets the PHP versions in range from composer.json
-- [WyriHaximus/github-action-renovatebot](https://github.com/WyriHaximus/github-action-renovatebot) ([v0.16.16](https://github.com/WyriHaximus/github-action-renovatebot/releases/tag/v0.16.16), 2 weeks ago) - Wrapper around renovatebot/github-action
 
 ---
 
