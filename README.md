@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [In initial set up](https://github.com/WyriHaximus/reactphp-pace/pull/1) on [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) (today)
 - [PSL Conflict fix](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/117) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (2 days ago)
 - [[4.x] Fix memory leak when calling `async()` from event loop callbacks](https://github.com/reactphp/async/pull/104) on [reactphp/async](https://github.com/reactphp/async) (2 days ago)
 - [Switch to node 24](https://github.com/WyriHaximusNet/docker-github-action-runner/pull/63) on [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (2 days ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Improve wording regarding `make` and `Docker`](https://github.com/WyriHaximus/Makefiles/pull/357) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
 - [Initial Pass](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/1) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (1 week ago)
 - [[mammatus] Add support for PDB&#39;s](https://github.com/MammatusPHP/helm-charts/pull/51) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (2 weeks ago)
-- [`Intel` should listen on `Kernel` not `Initialize`](https://github.com/MammatusPHP/app/pull/101) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 weeks ago)
 
 ---
 
