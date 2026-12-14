@@ -93,6 +93,9 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
+- [Dispatch shutdown from fiber](https://github.com/MammatusPHP/app/pull/103) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
+- [Pass `--no-coverage` when no coverage drivers are enabled](https://github.com/WyriHaximus/Makefiles/pull/369) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [Add `mutation-testing-filter` to run specific mutation tests](https://github.com/WyriHaximus/Makefiles/pull/368) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [In initial set up](https://github.com/WyriHaximus/reactphp-pace/pull/1) on [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) (today)
 - [PSL Conflict fix](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/117) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (2 days ago)
@@ -103,9 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [[1.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/290) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (4 days ago)
 - [Initial set up](https://github.com/MammatusPHP/structarmed/pull/1) on [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) (5 days ago)
 - [Behavior matching for `react-awaitable-observable`](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/5) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (6 days ago)
-- [Add `Vale` `CurlyQuotes` annotation comments to `MIT` license block in `README.md` and `etc/README.md.twig`](https://github.com/WyriHaximus/Makefiles/pull/360) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
-- [Improve wording regarding `make` and `Docker`](https://github.com/WyriHaximus/Makefiles/pull/357) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 week ago)
-- [Initial Pass](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation/pull/1) on [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) (1 week ago)
 
 ---
 
