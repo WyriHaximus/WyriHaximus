@@ -10,8 +10,9 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (today)
+- [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (1 day ago)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (1 day ago)
@@ -20,9 +21,8 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) (5 days ago)
 - [WyriHaximus/reactphp-awaitable-observable](https://github.com/WyriHaximus/reactphp-awaitable-observable) (6 days ago)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (6 days ago)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 week ago)
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (1 week ago)
-- [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (1 week ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 week ago)
 
 ---
 
@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Stop consuming when the consumer stops](https://github.com/MammatusPHP/queue/pull/101) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (today)
 - [Enable xdebug and protobuf on PHP 8.6](https://github.com/WyriHaximusNet/docker-php/pull/442) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (today)
 - [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
 - [Dispatch shutdown from fiber](https://github.com/MammatusPHP/app/pull/103) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (today)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Update `WyriHaximus/github-action-oci-image-supported-platforms` to `v1.0.0`](https://github.com/WyriHaximusNet/docker-github-action-runner/pull/62) on [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (2 days ago)
 - [[3.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/291) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (4 days ago)
 - [[1.x] Pin ext-event to 3.2.0 for PHP &lt; 8.1](https://github.com/reactphp/event-loop/pull/290) on [reactphp/event-loop](https://github.com/reactphp/event-loop) (4 days ago)
-- [Initial set up](https://github.com/MammatusPHP/structarmed/pull/1) on [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) (5 days ago)
 
 ---
 
