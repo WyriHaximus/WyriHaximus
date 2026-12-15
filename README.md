@@ -14,9 +14,9 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (today)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (today)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
-- [MammatusPHP/app](https://github.com/MammatusPHP/app) (1 day ago)
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (today)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
-- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (1 day ago)
+- [MammatusPHP/app](https://github.com/MammatusPHP/app) (1 day ago)
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (2 days ago)
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (2 days ago)
 - [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (3 days ago)
@@ -75,6 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) ([0.2.1](https://github.com/MammatusPHP/queue-attributes/releases/tag/0.2.1), today) - 
 - [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.1](https://github.com/MammatusPHP/queue/releases/tag/0.1.1), 1 day ago) - 
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), 1 day ago) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.3](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.3), 1 day ago) - Makefile building blocks
@@ -87,7 +88,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) ([4.6.0](https://github.com/WyriHaximus/php-coding-standard/releases/tag/4.6.0), 1 week ago) - PHP Coding Standard
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 1 week ago) - 🌯 PHPStan rules wrapper
 - [jakubkulhan/bunny](https://github.com/jakubkulhan/bunny) ([v0.6.0-beta.1](https://github.com/jakubkulhan/bunny/releases/tag/v0.6.0-beta.1), 2 weeks ago) - Performant pure-PHP AMQP (RabbitMQ) sync/async (ReactPHP) library
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.4](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.4), 2 weeks ago) - Shared GitHub Actions Workflows
 
 ---
 
