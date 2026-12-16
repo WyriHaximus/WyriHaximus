@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (today)
 - [Update QA utilities to `wyrihaximus/async-test-utilities` `14` and `wyrihaximus/makefiles` `0.16`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (today)
 - [Point Infection&#39;s PHPUnit runs at `var/phpunit/cache`](https://github.com/WyriHaximus/Makefiles/pull/371) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [Use the cache from a dev install on `--no-dev](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/130) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Pass `--no-coverage` when no coverage drivers are enabled](https://github.com/WyriHaximus/Makefiles/pull/369) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [Add `mutation-testing-filter` to run specific mutation tests](https://github.com/WyriHaximus/Makefiles/pull/368) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [In initial set up](https://github.com/WyriHaximus/reactphp-pace/pull/1) on [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) (2 days ago)
-- [PSL Conflict fix](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/117) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (4 days ago)
 
 ---
 
