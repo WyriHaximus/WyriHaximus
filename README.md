@@ -10,14 +10,14 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (1 day ago)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 day ago)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
+- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
 - [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (1 day ago)
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) (2 days ago)
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (3 days ago)
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (3 days ago)
 - [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (4 days ago)
@@ -93,6 +93,8 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14` and `wyrihaximus/makefiles` `0.16`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (today)
+- [Point Infection&#39;s PHPUnit runs at `var/phpunit/cache`](https://github.com/WyriHaximus/Makefiles/pull/371) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [Use the cache from a dev install on `--no-dev](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/130) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
 - [Add support for `SingleActiveConsumer`](https://github.com/MammatusPHP/queue/pull/104) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (1 day ago)
 - [Add `SingleActiveConsumer` attribute](https://github.com/MammatusPHP/queue-attributes/pull/57) on [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (1 day ago)
@@ -104,13 +106,12 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Add `mutation-testing-filter` to run specific mutation tests](https://github.com/WyriHaximus/Makefiles/pull/368) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [In initial set up](https://github.com/WyriHaximus/reactphp-pace/pull/1) on [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) (2 days ago)
 - [PSL Conflict fix](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/117) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (4 days ago)
-- [[4.x] Fix memory leak when calling `async()` from event loop callbacks](https://github.com/reactphp/async/pull/104) on [reactphp/async](https://github.com/reactphp/async) (4 days ago)
-- [Switch to node 24](https://github.com/WyriHaximusNet/docker-github-action-runner/pull/63) on [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (4 days ago)
 
 ---
 
 #### ⭐ Recent Stars
 
+- [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (today)
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop (2 days ago)
 - [ecosyste-ms/dashboards](https://github.com/ecosyste-ms/dashboards) - A web application to visualize and manage open source project data from the Ecosyste.ms API. (3 days ago)
 - [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (1 week ago)
@@ -123,7 +124,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. (1 month ago)
 - [LiangYuxuan/wow-casc-dbc](https://github.com/LiangYuxuan/wow-casc-dbc) - Node.js tool to fetch World of Warcraft data files from CASC and parse DBC/DB2 files. (1 month ago)
 - [boundwize/structarmed](https://github.com/boundwize/structarmed) - 🛡️ Ultra-fast configurable PHP architecture guards — define your layers and rules, then keep them enforced (1 month ago)
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (2 months ago)
 
 ---
 
