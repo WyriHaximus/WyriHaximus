@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [QA Baseline](https://github.com/php-api-clients/openapi-client-utils/pull/20) on [php-api-clients/openapi-client-utils](https://github.com/php-api-clients/openapi-client-utils) (today)
 - [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (today)
 - [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/representation/pull/25) on [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (today)
 - [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Enable xdebug and protobuf on PHP 8.6](https://github.com/WyriHaximusNet/docker-php/pull/442) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (3 days ago)
 - [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (3 days ago)
 - [Dispatch shutdown from fiber](https://github.com/MammatusPHP/app/pull/103) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (3 days ago)
-- [Pass `--no-coverage` when no coverage drivers are enabled](https://github.com/WyriHaximus/Makefiles/pull/369) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
 
 ---
 
