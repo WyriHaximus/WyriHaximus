@@ -10,7 +10,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
 - [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (2 days ago)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
@@ -75,11 +75,12 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), today) - Contracts for OpenAPI Tools
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.4](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.4), today) - Makefile building blocks
 - [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) ([1.9.3](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/releases/tag/1.9.3), 1 day ago) - Tooling for creating generative Composer Plugins
 - [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.2](https://github.com/MammatusPHP/queue/releases/tag/0.1.2), 2 days ago) - 
 - [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) ([0.2.1](https://github.com/MammatusPHP/queue-attributes/releases/tag/0.2.1), 2 days ago) - 
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), 3 days ago) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.3](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.3), 3 days ago) - Makefile building blocks
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), 3 days ago) - 
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/14.10.0), 4 days ago) - 
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.10.0), 4 days ago) - 
@@ -87,14 +88,15 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 1 week ago) - StructArmed preset for Mammatus
 - [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 1 week ago) - ReactPHP extension for PHPStan
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) ([4.6.0](https://github.com/WyriHaximus/php-coding-standard/releases/tag/4.6.0), 1 week ago) - PHP Coding Standard
-- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.11.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.11.0), 1 week ago) - 🌯 PHPStan rules wrapper
 
 ---
 
 #### 🔨 My recent Pull Requests
 
+- [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (today)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/representation/pull/25) on [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (today)
 - [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
-- [Update QA utilities to `wyrihaximus/async-test-utilities` `14` and `wyrihaximus/makefiles` `0.16`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (1 day ago)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (1 day ago)
 - [Point Infection&#39;s PHPUnit runs at `var/phpunit/cache`](https://github.com/WyriHaximus/Makefiles/pull/371) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
 - [Use the cache from a dev install on `--no-dev](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/130) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
 - [Add support for `SingleActiveConsumer`](https://github.com/MammatusPHP/queue/pull/104) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (2 days ago)
@@ -104,8 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (3 days ago)
 - [Dispatch shutdown from fiber](https://github.com/MammatusPHP/app/pull/103) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (3 days ago)
 - [Pass `--no-coverage` when no coverage drivers are enabled](https://github.com/WyriHaximus/Makefiles/pull/369) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
-- [Add `mutation-testing-filter` to run specific mutation tests](https://github.com/WyriHaximus/Makefiles/pull/368) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
-- [In initial set up](https://github.com/WyriHaximus/reactphp-pace/pull/1) on [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) (3 days ago)
 
 ---
 
