@@ -93,6 +93,11 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/generator-schema/pull/13) on [php-openapi-tools/generator-schema](https://github.com/php-openapi-tools/generator-schema) (today)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/generator-templates/pull/11) on [php-openapi-tools/generator-templates](https://github.com/php-openapi-tools/generator-templates) (today)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/generator-hydrator/pull/15) on [php-openapi-tools/generator-hydrator](https://github.com/php-openapi-tools/generator-hydrator) (today)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/generator/pull/12) on [php-openapi-tools/generator](https://github.com/php-openapi-tools/generator) (today)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/configuration/pull/11) on [php-openapi-tools/configuration](https://github.com/php-openapi-tools/configuration) (today)
 - [Follow Span Attributes into object properties](https://github.com/MammatusPHP/open-telemetry/pull/61) on [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
 - [[New Version] Update versions file to PHP 8.6.1](https://github.com/WyriHaximus/php-fake-php-version/pull/203) on [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (1 day ago)
 - [QA Baseline](https://github.com/php-api-clients/openapi-client-utils/pull/20) on [php-api-clients/openapi-client-utils](https://github.com/php-api-clients/openapi-client-utils) (1 day ago)
@@ -101,11 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
 - [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (2 days ago)
 - [Point Infection&#39;s PHPUnit runs at `var/phpunit/cache`](https://github.com/WyriHaximus/Makefiles/pull/371) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
-- [Use the cache from a dev install on `--no-dev](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/130) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (3 days ago)
-- [Add support for `SingleActiveConsumer`](https://github.com/MammatusPHP/queue/pull/104) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (3 days ago)
-- [Add `SingleActiveConsumer` attribute](https://github.com/MammatusPHP/queue-attributes/pull/57) on [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (3 days ago)
-- [Stop consuming when the consumer stops](https://github.com/MammatusPHP/queue/pull/101) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (4 days ago)
-- [Enable xdebug and protobuf on PHP 8.6](https://github.com/WyriHaximusNet/docker-php/pull/442) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (4 days ago)
 
 ---
 
