@@ -10,19 +10,19 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (today)
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (today)
-- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (2 days ago)
-- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (2 days ago)
-- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
-- [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (2 days ago)
-- [MammatusPHP/app](https://github.com/MammatusPHP/app) (3 days ago)
-- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (4 days ago)
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (4 days ago)
-- [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (5 days ago)
+- [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (1 day ago)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
+- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (3 days ago)
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (3 days ago)
+- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (3 days ago)
+- [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (3 days ago)
+- [MammatusPHP/app](https://github.com/MammatusPHP/app) (4 days ago)
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (5 days ago)
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (5 days ago)
+- [WyriHaximusNet/docker-github-action-runner](https://github.com/WyriHaximusNet/docker-github-action-runner) (6 days ago)
 
 ---
 
@@ -75,17 +75,17 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) ([1.9.38](https://github.com/WyriHaximus/php-fake-php-version/releases/tag/1.9.38), today) - Ever wanted a fake non-existing version number of PHP, well this package is for you!
-- [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), today) - Contracts for OpenAPI Tools
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.4](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.4), today) - Makefile building blocks
-- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) ([1.9.3](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/releases/tag/1.9.3), 1 day ago) - Tooling for creating generative Composer Plugins
-- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.2](https://github.com/MammatusPHP/queue/releases/tag/0.1.2), 2 days ago) - 
-- [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) ([0.2.1](https://github.com/MammatusPHP/queue-attributes/releases/tag/0.2.1), 2 days ago) - 
-- [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), 3 days ago) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
-- [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), 3 days ago) - 
-- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/14.10.0), 4 days ago) - 
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.10.0), 4 days ago) - 
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.9.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.9.0), 4 days ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
+- [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) ([1.9.38](https://github.com/WyriHaximus/php-fake-php-version/releases/tag/1.9.38), 1 day ago) - Ever wanted a fake non-existing version number of PHP, well this package is for you!
+- [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), 1 day ago) - Contracts for OpenAPI Tools
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.4](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.4), 1 day ago) - Makefile building blocks
+- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) ([1.9.3](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/releases/tag/1.9.3), 2 days ago) - Tooling for creating generative Composer Plugins
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.2](https://github.com/MammatusPHP/queue/releases/tag/0.1.2), 3 days ago) - 
+- [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) ([0.2.1](https://github.com/MammatusPHP/queue-attributes/releases/tag/0.2.1), 3 days ago) - 
+- [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), 4 days ago) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
+- [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), 4 days ago) - 
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/14.10.0), 5 days ago) - 
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.10.0), 5 days ago) - 
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.9.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.9.0), 5 days ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 - [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 1 week ago) - StructArmed preset for Mammatus
 - [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 1 week ago) - ReactPHP extension for PHPStan
 
@@ -93,31 +93,31 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
-- [[New Version] Update versions file to PHP 8.6.1](https://github.com/WyriHaximus/php-fake-php-version/pull/203) on [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (today)
-- [QA Baseline](https://github.com/php-api-clients/openapi-client-utils/pull/20) on [php-api-clients/openapi-client-utils](https://github.com/php-api-clients/openapi-client-utils) (today)
-- [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (today)
-- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/representation/pull/25) on [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (today)
-- [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (1 day ago)
-- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (1 day ago)
-- [Point Infection&#39;s PHPUnit runs at `var/phpunit/cache`](https://github.com/WyriHaximus/Makefiles/pull/371) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
-- [Use the cache from a dev install on `--no-dev](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/130) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
-- [Add support for `SingleActiveConsumer`](https://github.com/MammatusPHP/queue/pull/104) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (2 days ago)
-- [Add `SingleActiveConsumer` attribute](https://github.com/MammatusPHP/queue-attributes/pull/57) on [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (2 days ago)
-- [Stop consuming when the consumer stops](https://github.com/MammatusPHP/queue/pull/101) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (3 days ago)
-- [Enable xdebug and protobuf on PHP 8.6](https://github.com/WyriHaximusNet/docker-php/pull/442) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (3 days ago)
-- [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (3 days ago)
+- [[New Version] Update versions file to PHP 8.6.1](https://github.com/WyriHaximus/php-fake-php-version/pull/203) on [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (1 day ago)
+- [QA Baseline](https://github.com/php-api-clients/openapi-client-utils/pull/20) on [php-api-clients/openapi-client-utils](https://github.com/php-api-clients/openapi-client-utils) (1 day ago)
+- [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (1 day ago)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/representation/pull/25) on [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (1 day ago)
+- [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
+- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (2 days ago)
+- [Point Infection&#39;s PHPUnit runs at `var/phpunit/cache`](https://github.com/WyriHaximus/Makefiles/pull/371) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
+- [Use the cache from a dev install on `--no-dev](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/130) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (3 days ago)
+- [Add support for `SingleActiveConsumer`](https://github.com/MammatusPHP/queue/pull/104) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (3 days ago)
+- [Add `SingleActiveConsumer` attribute](https://github.com/MammatusPHP/queue-attributes/pull/57) on [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (3 days ago)
+- [Stop consuming when the consumer stops](https://github.com/MammatusPHP/queue/pull/101) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (4 days ago)
+- [Enable xdebug and protobuf on PHP 8.6](https://github.com/WyriHaximusNet/docker-php/pull/442) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (4 days ago)
+- [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (4 days ago)
 
 ---
 
 #### ⭐ Recent Stars
 
-- [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (1 day ago)
-- [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop (3 days ago)
-- [ecosyste-ms/dashboards](https://github.com/ecosyste-ms/dashboards) - A web application to visualize and manage open source project data from the Ecosyste.ms API. (4 days ago)
+- [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (2 days ago)
+- [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop (4 days ago)
+- [ecosyste-ms/dashboards](https://github.com/ecosyste-ms/dashboards) - A web application to visualize and manage open source project data from the Ecosyste.ms API. (5 days ago)
 - [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (1 week ago)
 - [nguyenthuan2412/native-playwright](https://github.com/nguyenthuan2412/native-playwright) - Playwright for PHP without Node.js: a native extension that drives Chromium over CDP. Full Locator/expect() API, Swoole coroutines, PHP 8.1–8.6. Install with PIE or PECL. (1 week ago)
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (1 week ago)
-- [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (1 week ago)
+- [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (2 weeks ago)
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. (2 weeks ago)
 - [PHPWatch/PHP-Symbols](https://github.com/PHPWatch/PHP-Symbols) - PHP Symbol data, automatically dumped, sorted, filtered, and saved to individual files across PHP 5.3 and later (2 weeks ago)
 - [phpstan/tally](https://github.com/phpstan/tally) - PHP benchmarking framework that doesn&#39;t care about wall-clock time or how fast your CPU is. (1 month ago)
