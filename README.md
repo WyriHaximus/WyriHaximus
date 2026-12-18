@@ -75,6 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.12.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.12.0), today) - 🌯 PHPStan rules wrapper
 - [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) ([1.9.38](https://github.com/WyriHaximus/php-fake-php-version/releases/tag/1.9.38), 1 day ago) - Ever wanted a fake non-existing version number of PHP, well this package is for you!
 - [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), 1 day ago) - Contracts for OpenAPI Tools
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.4](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.4), 1 day ago) - Makefile building blocks
@@ -87,7 +88,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.10.0), 5 days ago) - 
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.9.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.9.0), 5 days ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 - [MammatusPHP/structarmed](https://github.com/MammatusPHP/structarmed) ([0.1.0](https://github.com/MammatusPHP/structarmed/releases/tag/0.1.0), 1 week ago) - StructArmed preset for Mammatus
-- [WyriHaximus/phpstan-reactphp](https://github.com/WyriHaximus/phpstan-reactphp) ([3.1.0](https://github.com/WyriHaximus/phpstan-reactphp/releases/tag/3.1.0), 1 week ago) - ReactPHP extension for PHPStan
 
 ---
 
