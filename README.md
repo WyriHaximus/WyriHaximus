@@ -19,10 +19,10 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
 - [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (1 day ago)
 - [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
+- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (3 days ago)
+- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (3 days ago)
 - [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (3 days ago)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (3 days ago)
-- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (3 days ago)
-- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (3 days ago)
 
 ---
 
@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Drop type_coverage declare](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/278) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
 - [Disable ergebis noTernary](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/277) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
 - [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/generator-schema/pull/13) on [php-openapi-tools/generator-schema](https://github.com/php-openapi-tools/generator-schema) (today)
 - [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/generator-templates/pull/11) on [php-openapi-tools/generator-templates](https://github.com/php-openapi-tools/generator-templates) (today)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (1 day ago)
 - [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/representation/pull/25) on [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (1 day ago)
 - [Fix stale cache after class change](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/pull/131) on [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (2 days ago)
-- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/contract/pull/12) on [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) (2 days ago)
 
 ---
 
