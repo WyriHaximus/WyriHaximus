@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Follow Span Attributes into object properties](https://github.com/MammatusPHP/open-telemetry/pull/61) on [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
 - [[New Version] Update versions file to PHP 8.6.1](https://github.com/WyriHaximus/php-fake-php-version/pull/203) on [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (1 day ago)
 - [QA Baseline](https://github.com/php-api-clients/openapi-client-utils/pull/20) on [php-api-clients/openapi-client-utils](https://github.com/php-api-clients/openapi-client-utils) (1 day ago)
 - [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (1 day ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Add `SingleActiveConsumer` attribute](https://github.com/MammatusPHP/queue-attributes/pull/57) on [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) (3 days ago)
 - [Stop consuming when the consumer stops](https://github.com/MammatusPHP/queue/pull/101) on [MammatusPHP/queue](https://github.com/MammatusPHP/queue) (4 days ago)
 - [Enable xdebug and protobuf on PHP 8.6](https://github.com/WyriHaximusNet/docker-php/pull/442) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (4 days ago)
-- [Fix double loop start](https://github.com/MammatusPHP/app/pull/104) on [MammatusPHP/app](https://github.com/MammatusPHP/app) (4 days ago)
 
 ---
 
