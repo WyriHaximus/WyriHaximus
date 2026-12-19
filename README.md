@@ -10,18 +10,18 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (today)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (today)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (today)
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
-- [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) (1 day ago)
-- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (1 day ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
 - [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (1 day ago)
 - [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (1 day ago)
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (2 days ago)
+- [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) (1 day ago)
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (1 day ago)
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
 - [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (2 days ago)
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (2 days ago)
 - [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) (3 days ago)
 
 ---
@@ -93,6 +93,8 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Replace a regular Vale vocab `accept.txt` with the symlink](https://github.com/WyriHaximus/Makefiles/pull/373) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
+- [Skip `vendor/` directories at any depth in `syntax-php`](https://github.com/WyriHaximus/Makefiles/pull/372) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [Add waitUntil to wait for a condition instead of a fixed time](https://github.com/WyriHaximus/php-async-test-utilities/pull/444) on [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (today)
 - [Drop type_coverage declare](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/278) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (1 day ago)
 - [Disable ergebis noTernary](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/277) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (1 day ago)
@@ -104,8 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Follow Span Attributes into object properties](https://github.com/MammatusPHP/open-telemetry/pull/61) on [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 day ago)
 - [[New Version] Update versions file to PHP 8.6.1](https://github.com/WyriHaximus/php-fake-php-version/pull/203) on [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) (2 days ago)
 - [QA Baseline](https://github.com/php-api-clients/openapi-client-utils/pull/20) on [php-api-clients/openapi-client-utils](https://github.com/php-api-clients/openapi-client-utils) (2 days ago)
-- [Update QA utilities to `wyrihaximus/test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/registry/pull/19) on [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (2 days ago)
-- [Update QA utilities to `wyrihaximus/async-test-utilities` `14.10.0` and `wyrihaximus/makefiles` `0.16.4`](https://github.com/php-openapi-tools/representation/pull/25) on [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (2 days ago)
 
 ---
 
