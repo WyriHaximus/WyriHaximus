@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Generate code that is already in style](https://github.com/MammatusPHP/groups/pull/81) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (today)
 - [ Only look up a normal group in its own deployment](https://github.com/MammatusPHP/groups/pull/80) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (today)
 - [v1.1 Todo](https://github.com/WyriHaximus/github-workflows/pull/347) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [PECL =&gt; PIE](https://github.com/WyriHaximusNet/docker-php/pull/461) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (today)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Replace a regular Vale vocab `accept.txt` with the symlink](https://github.com/WyriHaximus/Makefiles/pull/373) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [Skip `vendor/` directories at any depth in `syntax-php`](https://github.com/WyriHaximus/Makefiles/pull/372) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [Add waitUntil to wait for a condition instead of a fixed time](https://github.com/WyriHaximus/php-async-test-utilities/pull/444) on [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (2 days ago)
-- [Drop type_coverage declare](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/278) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (3 days ago)
 
 ---
 
