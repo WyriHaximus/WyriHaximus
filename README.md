@@ -75,6 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [MammatusPHP/groups](https://github.com/MammatusPHP/groups) ([0.4.2](https://github.com/MammatusPHP/groups/releases/tag/0.4.2), today) - Group different components of you app into one process
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.5](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.5), 3 days ago) - Shared GitHub Actions Workflows
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.12.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.12.0), 4 days ago) - 🌯 PHPStan rules wrapper
 - [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) ([1.9.38](https://github.com/WyriHaximus/php-fake-php-version/releases/tag/1.9.38), 5 days ago) - Ever wanted a fake non-existing version number of PHP, well this package is for you!
@@ -87,7 +88,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), 1 week ago) - 
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/14.10.0), 1 week ago) - 
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([14.10.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/14.10.0), 1 week ago) - 
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([2.9.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/2.9.0), 1 week ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 
 ---
 
