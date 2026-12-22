@@ -10,19 +10,19 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (today)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
+- [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (today)
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 day ago)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (2 days ago)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (3 days ago)
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (3 days ago)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (3 days ago)
-- [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (4 days ago)
-- [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (4 days ago)
 - [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) (4 days ago)
+- [php-openapi-tools/representation](https://github.com/php-openapi-tools/representation) (4 days ago)
+- [php-openapi-tools/registry](https://github.com/php-openapi-tools/registry) (4 days ago)
 
 ---
 
@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [[reactphp] Update all dependencies](https://github.com/WyriHaximusNet/docker-redirect/pull/195) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (today)
 - [Spawn every daemon handler and generate groups in a stable order](https://github.com/MammatusPHP/groups/pull/83) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (1 day ago)
 - [Match Composer&#39;s return type for subscribed events](https://github.com/MammatusPHP/groups/pull/82) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (1 day ago)
 - [Generate code that is already in style](https://github.com/MammatusPHP/groups/pull/81) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (1 day ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Pin all versions and have Renovate bump them](https://github.com/WyriHaximusNet/docker-php/pull/443) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
 - [Fix redirect bugs and share one test suite](https://github.com/WyriHaximusNet/docker-redirect/pull/194) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (2 days ago)
 - [Let Infection threads follow the machine again instead of `etc/qa/infection.json5`](https://github.com/WyriHaximus/Makefiles/pull/374) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
-- [Replace a regular Vale vocab `accept.txt` with the symlink](https://github.com/WyriHaximus/Makefiles/pull/373) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
 
 ---
 
