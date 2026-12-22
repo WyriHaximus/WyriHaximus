@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [[mammatus] Keep pods behind a service serving while they leave rotation](https://github.com/MammatusPHP/helm-charts/pull/52) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (today)
 - [[reactphp] Update all dependencies](https://github.com/WyriHaximusNet/docker-redirect/pull/195) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (today)
 - [Spawn every daemon handler and generate groups in a stable order](https://github.com/MammatusPHP/groups/pull/83) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (1 day ago)
 - [Match Composer&#39;s return type for subscribed events](https://github.com/MammatusPHP/groups/pull/82) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (1 day ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Fall back to earlier run attempts when downloading CI artifacts from S3](https://github.com/WyriHaximus/github-workflows/pull/344) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (2 days ago)
 - [Pin all versions and have Renovate bump them](https://github.com/WyriHaximusNet/docker-php/pull/443) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
 - [Fix redirect bugs and share one test suite](https://github.com/WyriHaximusNet/docker-redirect/pull/194) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (2 days ago)
-- [Let Infection threads follow the machine again instead of `etc/qa/infection.json5`](https://github.com/WyriHaximus/Makefiles/pull/374) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
 
 ---
 
