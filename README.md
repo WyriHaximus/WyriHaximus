@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-create-milestone/pull/18) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (today)
 - [[mammatus] Keep pods behind a service serving while they leave rotation](https://github.com/MammatusPHP/helm-charts/pull/52) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 day ago)
 - [[reactphp] Update all dependencies](https://github.com/WyriHaximusNet/docker-redirect/pull/195) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (1 day ago)
 - [Spawn every daemon handler and generate groups in a stable order](https://github.com/MammatusPHP/groups/pull/83) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (2 days ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [v1.2 todo](https://github.com/WyriHaximus/github-workflows/pull/345) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (3 days ago)
 - [Fall back to earlier run attempts when downloading CI artifacts from S3](https://github.com/WyriHaximus/github-workflows/pull/344) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (3 days ago)
 - [Pin all versions and have Renovate bump them](https://github.com/WyriHaximusNet/docker-php/pull/443) on [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (3 days ago)
-- [Fix redirect bugs and share one test suite](https://github.com/WyriHaximusNet/docker-redirect/pull/194) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (3 days ago)
 
 ---
 
@@ -142,11 +142,11 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 👯 Check out some of my recent followers
 
+- [mojahid-sec](https://github.com/mojahid-sec)
 - [yinmingskie](https://github.com/yinmingskie)
 - [uforco](https://github.com/uforco)
 - [Zerriox](https://github.com/Zerriox)
 - [ArshiaIlaty](https://github.com/ArshiaIlaty)
-- [shinycrow0128](https://github.com/shinycrow0128)
 
 ---
 
