@@ -75,6 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) ([v1.0.0](https://github.com/WyriHaximus/github-action-close-milestone/releases/tag/v1.0.0), today) - Closes a milestone
 - [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) ([mammatus-0.0.27](https://github.com/MammatusPHP/helm-charts/releases/tag/mammatus-0.0.27), 1 day ago) - 
 - [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) ([v1.3.0](https://github.com/WyriHaximus/github-action-create-milestone/releases/tag/v1.3.0), 1 day ago) - Create a new milestone
 - [MammatusPHP/groups](https://github.com/MammatusPHP/groups) ([0.4.2](https://github.com/MammatusPHP/groups/releases/tag/0.4.2), 2 days ago) - Group different components of you app into one process
@@ -87,7 +88,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.2](https://github.com/MammatusPHP/queue/releases/tag/0.1.2), 1 week ago) - 
 - [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) ([0.2.1](https://github.com/MammatusPHP/queue-attributes/releases/tag/0.2.1), 1 week ago) - 
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), 1 week ago) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
-- [MammatusPHP/app](https://github.com/MammatusPHP/app) ([0.1.4](https://github.com/MammatusPHP/app/releases/tag/0.1.4), 1 week ago) - 
 
 ---
 
