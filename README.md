@@ -10,16 +10,16 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (today)
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (today)
 - [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 day ago)
 - [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (1 day ago)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (2 days ago)
-- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (2 days ago)
 - [MammatusPHP/kubernetes-events](https://github.com/MammatusPHP/kubernetes-events) (2 days ago)
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (2 days ago)
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (2 days ago)
 - [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (2 days ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (2 days ago)
 - [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (2 days ago)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (4 days ago)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (5 days ago)
@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-close-milestone/pull/3) on [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) (today)
 - [Support monorepo tags like `component/v1.2.3`](https://github.com/WyriHaximus/github-action-next-semvers/pull/147) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (today)
 - [Finish the `wyrihaximus/makefiles` setup](https://github.com/WyriHaximus/github-action-next-semvers/pull/146) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 day ago)
 - [Upgrade to PHP `8.5` and adopt `wyrihaximus/makefiles`](https://github.com/WyriHaximus/github-action-next-semvers/pull/145) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 day ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-create-milestone/pull/18) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (1 day ago)
 - [[mammatus] Keep pods behind a service serving while they leave rotation](https://github.com/MammatusPHP/helm-charts/pull/52) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (2 days ago)
 - [[reactphp] Update all dependencies](https://github.com/WyriHaximusNet/docker-redirect/pull/195) on [WyriHaximusNet/docker-redirect](https://github.com/WyriHaximusNet/docker-redirect) (2 days ago)
-- [Spawn every daemon handler and generate groups in a stable order](https://github.com/MammatusPHP/groups/pull/83) on [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (3 days ago)
 
 ---
 
