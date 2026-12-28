@@ -10,12 +10,12 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (today)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (today)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (2 days ago)
 - [WyriHaximus/github-action-helm3](https://github.com/WyriHaximus/github-action-helm3) (2 days ago)
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (3 days ago)
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (3 days ago)
 - [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (4 days ago)
 - [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (4 days ago)
 - [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (5 days ago)
@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Keep the parts that tagged images need in the GHCR cleanup](https://github.com/WyriHaximus/github-workflows/pull/352) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [Add `skip`, `reachableFrom`, `useLsRemote` and `remote` inputs](https://github.com/WyriHaximus/github-action-get-previous-tag/pull/103) on [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (4 days ago)
 - [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-close-milestone/pull/3) on [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) (4 days ago)
 - [Support monorepo tags like `component/v1.2.3`](https://github.com/WyriHaximus/github-action-next-semvers/pull/147) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (4 days ago)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Fetch tags when setting the milestone](https://github.com/WyriHaximus/github-action-create-milestone/pull/27) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (5 days ago)
 - [Publish multi arch images to GHCR](https://github.com/WyriHaximus/github-action-next-semvers/pull/142) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (5 days ago)
 - [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-create-milestone/pull/18) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (5 days ago)
-- [[mammatus] Keep pods behind a service serving while they leave rotation](https://github.com/MammatusPHP/helm-charts/pull/52) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (6 days ago)
 
 ---
 
