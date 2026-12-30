@@ -10,19 +10,19 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (today)
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
-- [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (1 day ago)
-- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 day ago)
-- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (3 days ago)
-- [WyriHaximus/github-action-helm3](https://github.com/WyriHaximus/github-action-helm3) (3 days ago)
-- [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (5 days ago)
-- [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (5 days ago)
-- [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (6 days ago)
-- [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (6 days ago)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 week ago)
-- [MammatusPHP/kubernetes-events](https://github.com/MammatusPHP/kubernetes-events) (1 week ago)
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (2 days ago)
+- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
+- [WyriHaximus/github-action-composer-php-versions-in-range](https://github.com/WyriHaximus/github-action-composer-php-versions-in-range) (2 days ago)
+- [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (4 days ago)
+- [WyriHaximus/github-action-helm3](https://github.com/WyriHaximus/github-action-helm3) (4 days ago)
+- [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (6 days ago)
+- [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (6 days ago)
+- [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (1 week ago)
+- [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (1 week ago)
+- [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (1 week ago)
 
 ---
 
@@ -75,16 +75,16 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) ([v1.0.0](https://github.com/WyriHaximus/github-action-close-milestone/releases/tag/v1.0.0), 5 days ago) - Closes a milestone
-- [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) ([mammatus-0.0.27](https://github.com/MammatusPHP/helm-charts/releases/tag/mammatus-0.0.27), 6 days ago) - 
-- [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) ([v1.3.0](https://github.com/WyriHaximus/github-action-create-milestone/releases/tag/v1.3.0), 6 days ago) - Create a new milestone
+- [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) ([v1.0.0](https://github.com/WyriHaximus/github-action-close-milestone/releases/tag/v1.0.0), 6 days ago) - Closes a milestone
+- [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) ([mammatus-0.0.27](https://github.com/MammatusPHP/helm-charts/releases/tag/mammatus-0.0.27), 1 week ago) - 
+- [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) ([v1.3.0](https://github.com/WyriHaximus/github-action-create-milestone/releases/tag/v1.3.0), 1 week ago) - Create a new milestone
 - [MammatusPHP/groups](https://github.com/MammatusPHP/groups) ([0.4.2](https://github.com/MammatusPHP/groups/releases/tag/0.4.2), 1 week ago) - Group different components of you app into one process
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.5](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.5), 1 week ago) - Shared GitHub Actions Workflows
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.12.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.12.0), 1 week ago) - 🌯 PHPStan rules wrapper
 - [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) ([1.9.38](https://github.com/WyriHaximus/php-fake-php-version/releases/tag/1.9.38), 1 week ago) - Ever wanted a fake non-existing version number of PHP, well this package is for you!
 - [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), 1 week ago) - Contracts for OpenAPI Tools
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.4](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.4), 1 week ago) - Makefile building blocks
-- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) ([1.9.3](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/releases/tag/1.9.3), 1 week ago) - Tooling for creating generative Composer Plugins
+- [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) ([1.9.3](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/releases/tag/1.9.3), 2 weeks ago) - Tooling for creating generative Composer Plugins
 - [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.2](https://github.com/MammatusPHP/queue/releases/tag/0.1.2), 2 weeks ago) - 
 - [MammatusPHP/queue-attributes](https://github.com/MammatusPHP/queue-attributes) ([0.2.1](https://github.com/MammatusPHP/queue-attributes/releases/tag/0.2.1), 2 weeks ago) - 
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) ([1.0.0](https://github.com/WyriHaximus/reactphp-pace/releases/tag/1.0.0), 2 weeks ago) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
@@ -93,31 +93,31 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
-- [Keep the parts that tagged images need in the GHCR cleanup](https://github.com/WyriHaximus/github-workflows/pull/352) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
-- [Add `skip`, `reachableFrom`, `useLsRemote` and `remote` inputs](https://github.com/WyriHaximus/github-action-get-previous-tag/pull/103) on [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (5 days ago)
-- [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-close-milestone/pull/3) on [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) (5 days ago)
-- [Support monorepo tags like `component/v1.2.3`](https://github.com/WyriHaximus/github-action-next-semvers/pull/147) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (5 days ago)
-- [Finish the `wyrihaximus/makefiles` setup](https://github.com/WyriHaximus/github-action-next-semvers/pull/146) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (6 days ago)
-- [Upgrade to PHP `8.5` and adopt `wyrihaximus/makefiles`](https://github.com/WyriHaximus/github-action-next-semvers/pull/145) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (6 days ago)
-- [Fix `Set Milestone` not finding the previous tag](https://github.com/WyriHaximus/github-action-next-semvers/pull/144) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (6 days ago)
-- [[mammatus] Spread the pods of each deployment over the nodes](https://github.com/MammatusPHP/helm-charts/pull/54) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (6 days ago)
-- [Send release annotations to Grafana](https://github.com/WyriHaximus/github-workflows/pull/349) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (6 days ago)
-- [[mammatus] Make probe timings, the CPU and memory limits, autoscaler behavior and unhealthy pod eviction configurable](https://github.com/MammatusPHP/helm-charts/pull/53) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (6 days ago)
-- [Fetch tags when setting the milestone](https://github.com/WyriHaximus/github-action-create-milestone/pull/27) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (6 days ago)
-- [Publish multi arch images to GHCR](https://github.com/WyriHaximus/github-action-next-semvers/pull/142) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (6 days ago)
-- [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-create-milestone/pull/18) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (6 days ago)
+- [Keep the parts that tagged images need in the GHCR cleanup](https://github.com/WyriHaximus/github-workflows/pull/352) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (2 days ago)
+- [Add `skip`, `reachableFrom`, `useLsRemote` and `remote` inputs](https://github.com/WyriHaximus/github-action-get-previous-tag/pull/103) on [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (6 days ago)
+- [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-close-milestone/pull/3) on [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) (6 days ago)
+- [Support monorepo tags like `component/v1.2.3`](https://github.com/WyriHaximus/github-action-next-semvers/pull/147) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (6 days ago)
+- [Finish the `wyrihaximus/makefiles` setup](https://github.com/WyriHaximus/github-action-next-semvers/pull/146) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
+- [Upgrade to PHP `8.5` and adopt `wyrihaximus/makefiles`](https://github.com/WyriHaximus/github-action-next-semvers/pull/145) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
+- [Fix `Set Milestone` not finding the previous tag](https://github.com/WyriHaximus/github-action-next-semvers/pull/144) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
+- [[mammatus] Spread the pods of each deployment over the nodes](https://github.com/MammatusPHP/helm-charts/pull/54) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
+- [Send release annotations to Grafana](https://github.com/WyriHaximus/github-workflows/pull/349) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 week ago)
+- [[mammatus] Make probe timings, the CPU and memory limits, autoscaler behavior and unhealthy pod eviction configurable](https://github.com/MammatusPHP/helm-charts/pull/53) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
+- [Fetch tags when setting the milestone](https://github.com/WyriHaximus/github-action-create-milestone/pull/27) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (1 week ago)
+- [Publish multi arch images to GHCR](https://github.com/WyriHaximus/github-action-next-semvers/pull/142) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
+- [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-create-milestone/pull/18) on [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) (1 week ago)
 
 ---
 
 #### ⭐ Recent Stars
 
-- [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog) - The architecture catalog for your engineering teams and AI agents. (4 days ago)
-- [Valgorithms/rigmesh](https://github.com/Valgorithms/rigmesh) - OS-agnostic distributed hardware-sharing and remote-control framework built on ReactPHP, DiscordPHP, and modular submodules. (5 days ago)
-- [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (1 week ago)
+- [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog) - The architecture catalog for your engineering teams and AI agents. (5 days ago)
+- [Valgorithms/rigmesh](https://github.com/Valgorithms/rigmesh) - OS-agnostic distributed hardware-sharing and remote-control framework built on ReactPHP, DiscordPHP, and modular submodules. (6 days ago)
+- [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (2 weeks ago)
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop (2 weeks ago)
 - [ecosyste-ms/dashboards](https://github.com/ecosyste-ms/dashboards) - A web application to visualize and manage open source project data from the Ecosyste.ms API. (2 weeks ago)
-- [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (2 weeks ago)
-- [nguyenthuan2412/native-playwright](https://github.com/nguyenthuan2412/native-playwright) - Playwright for PHP without Node.js: a native extension that drives Chromium over CDP. Full Locator/expect() API, Swoole coroutines, PHP 8.1–8.6. Install with PIE or PECL. (2 weeks ago)
+- [jakzal/toolbox](https://github.com/jakzal/toolbox) - Helps to discover and install tools (3 weeks ago)
+- [nguyenthuan2412/native-playwright](https://github.com/nguyenthuan2412/native-playwright) - Playwright for PHP without Node.js: a native extension that drives Chromium over CDP. Full Locator/expect() API, Swoole coroutines, PHP 8.1–8.6. Install with PIE or PECL. (3 weeks ago)
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (3 weeks ago)
 - [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (3 weeks ago)
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. (1 month ago)
