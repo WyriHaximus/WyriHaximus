@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Add StructArmed through `wyrihaximus/structarmed-config`](https://github.com/WyriHaximus/rectorphp-config/pull/24) on [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (today)
 - [Add Structarmed](https://github.com/WyriHaximus/Makefiles/pull/379) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
 - [Add structarmed for code quality](https://github.com/WyriHaximus/php-test-utilities/pull/1383) on [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (today)
 - [Add `boundwize/structarmed` to the toolset](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/133) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Keep the parts that tagged images need in the GHCR cleanup](https://github.com/WyriHaximus/github-workflows/pull/352) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (4 days ago)
 - [Add `skip`, `reachableFrom`, `useLsRemote` and `remote` inputs](https://github.com/WyriHaximus/github-action-get-previous-tag/pull/103) on [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) (1 week ago)
 - [Publish multi arch image to GHCR](https://github.com/WyriHaximus/github-action-close-milestone/pull/3) on [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) (1 week ago)
-- [Support monorepo tags like `component/v1.2.3`](https://github.com/WyriHaximus/github-action-next-semvers/pull/147) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
 
 ---
 
