@@ -10,10 +10,10 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
 - [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (today)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 day ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 day ago)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 day ago)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
 - [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (2 days ago)
@@ -57,6 +57,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🌱 My latest projects
 
+- [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) - 🏛️ StructArmed configuration tooling
 - [WyriHaximus/reactphp-pace](https://github.com/WyriHaximus/reactphp-pace) - ⏳ Pace long loops so they don&#39;t block the ReactPHP event loop
 - [WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation](https://github.com/WyriHaximus/reactphp-transport-neutral-push-to-awaitable-iterator-foundation) - 
 - [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) - My RectorPHP configuration tooling and additional rules 
@@ -69,12 +70,12 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [WyriHaximus/github-action-renovatebot](https://github.com/WyriHaximus/github-action-renovatebot) - Wrapper around renovatebot/github-action
 - [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) - renovate-runner
 - [WyriHaximus/hass-entity-to-prometheus-push-gateway](https://github.com/WyriHaximus/hass-entity-to-prometheus-push-gateway) - 
-- [WyriHaximus/github-action-testinfra](https://github.com/WyriHaximus/github-action-testinfra) - GitHub Action running your TestInfra tests
 
 ---
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) ([0.1.0](https://github.com/WyriHaximus/php-structarmed-config/releases/tag/0.1.0), today) - 🏛️ StructArmed configuration tooling
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.6](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.6), 2 days ago) - Shared GitHub Actions Workflows
 - [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) ([v2.2.0](https://github.com/WyriHaximus/github-action-get-previous-tag/releases/tag/v2.2.0), 2 days ago) - Get the previous tag
 - [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) ([2.7.1](https://github.com/WyriHaximus/php-broadcast/releases/tag/2.7.1), 2 days ago) - PSR-14 Event Processing and Notification package
@@ -87,12 +88,13 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), 2 weeks ago) - Contracts for OpenAPI Tools
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.16.4](https://github.com/WyriHaximus/Makefiles/releases/tag/0.16.4), 2 weeks ago) - Makefile building blocks
 - [WyriHaximus/php-generative-composer-plugin-tooling](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling) ([1.9.3](https://github.com/WyriHaximus/php-generative-composer-plugin-tooling/releases/tag/1.9.3), 2 weeks ago) - Tooling for creating generative Composer Plugins
-- [MammatusPHP/queue](https://github.com/MammatusPHP/queue) ([0.1.2](https://github.com/MammatusPHP/queue/releases/tag/0.1.2), 2 weeks ago) - 
 
 ---
 
 #### 🔨 My recent Pull Requests
 
+- [Rename `configure` to `package`](https://github.com/WyriHaximus/php-structarmed-config/pull/2) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
+- [Initial set up](https://github.com/WyriHaximus/php-structarmed-config/pull/1) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
 - [Build the Helm chart while Terraform and the OCI retag run](https://github.com/WyriHaximus/github-workflows/pull/359) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
 - [v1.3 RoadMap](https://github.com/WyriHaximus/github-workflows/pull/357) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (2 days ago)
 - [Fix release management and run from a prebuilt multi-arch image](https://github.com/WyriHaximus/github-action-jwage-changelog-generator/pull/92) on [WyriHaximus/github-action-jwage-changelog-generator](https://github.com/WyriHaximus/github-action-jwage-changelog-generator) (2 days ago)
@@ -104,8 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Upgrade to PHP `8.5` and adopt `wyrihaximus/makefiles`](https://github.com/WyriHaximus/github-action-next-semvers/pull/145) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
 - [Fix `Set Milestone` not finding the previous tag](https://github.com/WyriHaximus/github-action-next-semvers/pull/144) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
 - [[mammatus] Spread the pods of each deployment over the nodes](https://github.com/MammatusPHP/helm-charts/pull/54) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
-- [Send release annotations to Grafana](https://github.com/WyriHaximus/github-workflows/pull/349) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 week ago)
-- [[mammatus] Make probe timings, the CPU and memory limits, autoscaler behavior and unhealthy pod eviction configurable](https://github.com/MammatusPHP/helm-charts/pull/53) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
 
 ---
 
