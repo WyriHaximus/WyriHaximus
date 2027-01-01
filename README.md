@@ -75,7 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) ([0.1.0](https://github.com/WyriHaximus/php-structarmed-config/releases/tag/0.1.0), today) - 🏛️ StructArmed configuration tooling
+- [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) ([0.2.0](https://github.com/WyriHaximus/php-structarmed-config/releases/tag/0.2.0), today) - 🏛️ StructArmed configuration tooling
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.6](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.6), 2 days ago) - Shared GitHub Actions Workflows
 - [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) ([v2.2.0](https://github.com/WyriHaximus/github-action-get-previous-tag/releases/tag/v2.2.0), 2 days ago) - Get the previous tag
 - [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) ([2.7.1](https://github.com/WyriHaximus/php-broadcast/releases/tag/2.7.1), 2 days ago) - PSR-14 Event Processing and Notification package
@@ -93,6 +93,8 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Add `boundwize/structarmed` to the toolset](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/133) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
+- [Introduce project entrypoint](https://github.com/WyriHaximus/php-structarmed-config/pull/5) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
 - [Rename `configure` to `package`](https://github.com/WyriHaximus/php-structarmed-config/pull/2) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
 - [Initial set up](https://github.com/WyriHaximus/php-structarmed-config/pull/1) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
 - [Build the Helm chart while Terraform and the OCI retag run](https://github.com/WyriHaximus/github-workflows/pull/359) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
@@ -104,8 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Support monorepo tags like `component/v1.2.3`](https://github.com/WyriHaximus/github-action-next-semvers/pull/147) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
 - [Finish the `wyrihaximus/makefiles` setup](https://github.com/WyriHaximus/github-action-next-semvers/pull/146) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
 - [Upgrade to PHP `8.5` and adopt `wyrihaximus/makefiles`](https://github.com/WyriHaximus/github-action-next-semvers/pull/145) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
-- [Fix `Set Milestone` not finding the previous tag](https://github.com/WyriHaximus/github-action-next-semvers/pull/144) on [WyriHaximus/github-action-next-semvers](https://github.com/WyriHaximus/github-action-next-semvers) (1 week ago)
-- [[mammatus] Spread the pods of each deployment over the nodes](https://github.com/MammatusPHP/helm-charts/pull/54) on [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) (1 week ago)
 
 ---
 
