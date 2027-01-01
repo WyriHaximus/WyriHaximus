@@ -111,6 +111,9 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### ⭐ Recent Stars
 
+- [hetznercloud/awesome-hcloud](https://github.com/hetznercloud/awesome-hcloud) - A curated list of awesome libraries, tools, and integrations for Hetzner Cloud (today)
+- [stubbi/karpenter-provider-hetzner](https://github.com/stubbi/karpenter-provider-hetzner) - Karpenter cloud provider for Hetzner Cloud (today)
+- [jangraefen/hcloud-pricing-exporter](https://github.com/jangraefen/hcloud-pricing-exporter) - A prometheus exporter for the current pricing and costs of your HCloud account (today)
 - [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog) - The architecture catalog for your engineering teams and AI agents. (1 week ago)
 - [Valgorithms/rigmesh](https://github.com/Valgorithms/rigmesh) - OS-agnostic distributed hardware-sharing and remote-control framework built on ReactPHP, DiscordPHP, and modular submodules. (1 week ago)
 - [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (2 weeks ago)
@@ -121,9 +124,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. (3 weeks ago)
 - [CopernicaMarketingSoftware/PHP-JS](https://github.com/CopernicaMarketingSoftware/PHP-JS) - A library to integrate the Google V8 Javascript Engine in PHP (4 weeks ago)
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. (1 month ago)
-- [PHPWatch/PHP-Symbols](https://github.com/PHPWatch/PHP-Symbols) - PHP Symbol data, automatically dumped, sorted, filtered, and saved to individual files across PHP 5.3 and later (1 month ago)
-- [phpstan/tally](https://github.com/phpstan/tally) - PHP benchmarking framework that doesn&#39;t care about wall-clock time or how fast your CPU is. (1 month ago)
-- [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. (1 month ago)
 
 ---
 
