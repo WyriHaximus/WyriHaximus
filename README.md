@@ -10,18 +10,18 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (today)
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (today)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (today)
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (today)
 - [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) (1 day ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
 - [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (1 day ago)
 - [WyriHaximus/php-simple-twig](https://github.com/WyriHaximus/php-simple-twig) (1 day ago)
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
 - [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (2 days ago)
 - [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (3 days ago)
 
 ---
@@ -75,9 +75,9 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.2.1](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.2.1), today) - Shared GitHub Actions Workflows
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([16.0.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/16.0.0), today) - 
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.17.0](https://github.com/WyriHaximus/Makefiles/releases/tag/0.17.0), today) - Makefile building blocks
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.2.0](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.2.0), today) - Shared GitHub Actions Workflows
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([15.0.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/15.0.0), today) - 🌯 PHPStan rules wrapper
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([15.0.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/15.0.0), today) - 
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([3.0.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/3.0.0), 1 day ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Use the initial tag itself for the first release](https://github.com/WyriHaximus/github-workflows/pull/364) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [Cut off long Helm diffs](https://github.com/WyriHaximus/github-workflows/pull/363) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [Take each S3 artifact from the newest run attempt that has it](https://github.com/WyriHaximus/github-workflows/pull/362) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [Update the included rulesets in `README.md` automatically](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/285) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Add Structarmed](https://github.com/WyriHaximus/Makefiles/pull/379) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
 - [Add structarmed for code quality](https://github.com/WyriHaximus/php-test-utilities/pull/1383) on [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (1 day ago)
 - [Add `boundwize/structarmed` to the toolset](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/133) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
-- [Introduce project entrypoint](https://github.com/WyriHaximus/php-structarmed-config/pull/5) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (1 day ago)
 
 ---
 
