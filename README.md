@@ -75,11 +75,11 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([16.0.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/16.0.0), today) - 
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.17.0](https://github.com/WyriHaximus/Makefiles/releases/tag/0.17.0), today) - Makefile building blocks
 - [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.2.0](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.2.0), today) - Shared GitHub Actions Workflows
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([15.0.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/15.0.0), today) - 🌯 PHPStan rules wrapper
 - [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([15.0.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/15.0.0), today) - 
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([15.0.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/15.0.0), 1 day ago) - 
 - [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([3.0.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/3.0.0), 1 day ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
 - [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) ([0.2.0](https://github.com/WyriHaximus/php-structarmed-config/releases/tag/0.2.0), 1 day ago) - 🏛️ StructArmed configuration tooling
 - [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) ([v2.2.0](https://github.com/WyriHaximus/github-action-get-previous-tag/releases/tag/v2.2.0), 3 days ago) - Get the previous tag
