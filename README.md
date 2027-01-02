@@ -10,19 +10,19 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 💻 Check out what I'm currently working on
 
-- [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (today)
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (today)
-- [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) (today)
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
-- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (today)
-- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (today)
+- [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [WyriHaximus/php-simple-twig](https://github.com/WyriHaximus/php-simple-twig) (today)
-- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (1 day ago)
-- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (1 day ago)
-- [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (2 days ago)
-- [MammatusPHP/groups](https://github.com/MammatusPHP/groups) (2 days ago)
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) (today)
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
+- [WyriHaximus/php-coding-standard](https://github.com/WyriHaximus/php-coding-standard) (1 day ago)
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
+- [WyriHaximus/php-simple-twig](https://github.com/WyriHaximus/php-simple-twig) (1 day ago)
+- [WyriHaximus/renovate-runner](https://github.com/WyriHaximus/renovate-runner) (1 day ago)
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (1 day ago)
+- [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (1 day ago)
+- [MammatusPHP/open-telemetry](https://github.com/MammatusPHP/open-telemetry) (2 days ago)
+- [WyriHaximusNet/docker-php](https://github.com/WyriHaximusNet/docker-php) (2 days ago)
+- [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) (3 days ago)
 
 ---
 
@@ -75,45 +75,45 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([15.0.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/15.0.0), today) - 
-- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([3.0.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/3.0.0), today) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
-- [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) ([0.2.0](https://github.com/WyriHaximus/php-structarmed-config/releases/tag/0.2.0), today) - 🏛️ StructArmed configuration tooling
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.6](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.6), 2 days ago) - Shared GitHub Actions Workflows
-- [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) ([v2.2.0](https://github.com/WyriHaximus/github-action-get-previous-tag/releases/tag/v2.2.0), 2 days ago) - Get the previous tag
-- [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) ([2.7.1](https://github.com/WyriHaximus/php-broadcast/releases/tag/2.7.1), 2 days ago) - PSR-14 Event Processing and Notification package
+- [WyriHaximus/php-async-test-utilities](https://github.com/WyriHaximus/php-async-test-utilities) ([15.0.0](https://github.com/WyriHaximus/php-async-test-utilities/releases/tag/15.0.0), today) - 
+- [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([15.0.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/15.0.0), 1 day ago) - 
+- [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) ([3.0.0](https://github.com/WyriHaximus/php-qa-tooling-wrapper/releases/tag/3.0.0), 1 day ago) - QA Tooling Wrapper for `wyrihaximus/test-utilities`
+- [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) ([0.2.0](https://github.com/WyriHaximus/php-structarmed-config/releases/tag/0.2.0), 1 day ago) - 🏛️ StructArmed configuration tooling
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.1.6](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.1.6), 3 days ago) - Shared GitHub Actions Workflows
+- [WyriHaximus/github-action-get-previous-tag](https://github.com/WyriHaximus/github-action-get-previous-tag) ([v2.2.0](https://github.com/WyriHaximus/github-action-get-previous-tag/releases/tag/v2.2.0), 3 days ago) - Get the previous tag
+- [WyriHaximus/php-broadcast](https://github.com/WyriHaximus/php-broadcast) ([2.7.1](https://github.com/WyriHaximus/php-broadcast/releases/tag/2.7.1), 3 days ago) - PSR-14 Event Processing and Notification package
 - [WyriHaximus/github-action-close-milestone](https://github.com/WyriHaximus/github-action-close-milestone) ([v1.0.0](https://github.com/WyriHaximus/github-action-close-milestone/releases/tag/v1.0.0), 1 week ago) - Closes a milestone
 - [MammatusPHP/helm-charts](https://github.com/MammatusPHP/helm-charts) ([mammatus-0.0.27](https://github.com/MammatusPHP/helm-charts/releases/tag/mammatus-0.0.27), 1 week ago) - 
 - [WyriHaximus/github-action-create-milestone](https://github.com/WyriHaximus/github-action-create-milestone) ([v1.3.0](https://github.com/WyriHaximus/github-action-create-milestone/releases/tag/v1.3.0), 1 week ago) - Create a new milestone
 - [MammatusPHP/groups](https://github.com/MammatusPHP/groups) ([0.4.2](https://github.com/MammatusPHP/groups/releases/tag/0.4.2), 1 week ago) - Group different components of you app into one process
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([14.12.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/14.12.0), 2 weeks ago) - 🌯 PHPStan rules wrapper
 - [WyriHaximus/php-fake-php-version](https://github.com/WyriHaximus/php-fake-php-version) ([1.9.38](https://github.com/WyriHaximus/php-fake-php-version/releases/tag/1.9.38), 2 weeks ago) - Ever wanted a fake non-existing version number of PHP, well this package is for you!
-- [php-openapi-tools/contract](https://github.com/php-openapi-tools/contract) ([0.1.1](https://github.com/php-openapi-tools/contract/releases/tag/0.1.1), 2 weeks ago) - Contracts for OpenAPI Tools
 
 ---
 
 #### 🔨 My recent Pull Requests
 
-- [Let git detect binary files in `.gitattributes`](https://github.com/WyriHaximus/Makefiles/pull/382) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [Turn off macOS by default](https://github.com/WyriHaximus/Makefiles/pull/380) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [Show the Helm Diff against the base branch next to the one against the cluster](https://github.com/WyriHaximus/github-workflows/pull/361) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
-- [Make the can-require jobs fail only when the package can&#39;t be installed](https://github.com/WyriHaximus/github-workflows/pull/360) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
-- [Add StructArmed through `wyrihaximus/structarmed-config`](https://github.com/WyriHaximus/rectorphp-config/pull/24) on [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (today)
-- [Add Structarmed](https://github.com/WyriHaximus/Makefiles/pull/379) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (today)
-- [Add structarmed for code quality](https://github.com/WyriHaximus/php-test-utilities/pull/1383) on [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (today)
-- [Add `boundwize/structarmed` to the toolset](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/133) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (today)
-- [Introduce project entrypoint](https://github.com/WyriHaximus/php-structarmed-config/pull/5) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
-- [Rename `configure` to `package`](https://github.com/WyriHaximus/php-structarmed-config/pull/2) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
-- [Initial set up](https://github.com/WyriHaximus/php-structarmed-config/pull/1) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (today)
-- [Build the Helm chart while Terraform and the OCI retag run](https://github.com/WyriHaximus/github-workflows/pull/359) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
-- [v1.3 RoadMap](https://github.com/WyriHaximus/github-workflows/pull/357) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (2 days ago)
+- [Replace `symplify/phpstan-extensions` with `symplify/phpstan-rules`](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/pull/284) on [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) (today)
+- [Let git detect binary files in `.gitattributes`](https://github.com/WyriHaximus/Makefiles/pull/382) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
+- [Turn off macOS by default](https://github.com/WyriHaximus/Makefiles/pull/380) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
+- [Show the Helm Diff against the base branch next to the one against the cluster](https://github.com/WyriHaximus/github-workflows/pull/361) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
+- [Make the can-require jobs fail only when the package can&#39;t be installed](https://github.com/WyriHaximus/github-workflows/pull/360) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (1 day ago)
+- [Add StructArmed through `wyrihaximus/structarmed-config`](https://github.com/WyriHaximus/rectorphp-config/pull/24) on [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (1 day ago)
+- [Add Structarmed](https://github.com/WyriHaximus/Makefiles/pull/379) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
+- [Add structarmed for code quality](https://github.com/WyriHaximus/php-test-utilities/pull/1383) on [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (1 day ago)
+- [Add `boundwize/structarmed` to the toolset](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/133) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
+- [Introduce project entrypoint](https://github.com/WyriHaximus/php-structarmed-config/pull/5) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (1 day ago)
+- [Rename `configure` to `package`](https://github.com/WyriHaximus/php-structarmed-config/pull/2) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (1 day ago)
+- [Initial set up](https://github.com/WyriHaximus/php-structarmed-config/pull/1) on [WyriHaximus/php-structarmed-config](https://github.com/WyriHaximus/php-structarmed-config) (1 day ago)
+- [Build the Helm chart while Terraform and the OCI retag run](https://github.com/WyriHaximus/github-workflows/pull/359) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (2 days ago)
 
 ---
 
 #### ⭐ Recent Stars
 
-- [hetznercloud/awesome-hcloud](https://github.com/hetznercloud/awesome-hcloud) - A curated list of awesome libraries, tools, and integrations for Hetzner Cloud (today)
-- [stubbi/karpenter-provider-hetzner](https://github.com/stubbi/karpenter-provider-hetzner) - Karpenter cloud provider for Hetzner Cloud (today)
-- [jangraefen/hcloud-pricing-exporter](https://github.com/jangraefen/hcloud-pricing-exporter) - A prometheus exporter for the current pricing and costs of your HCloud account (today)
+- [hetznercloud/awesome-hcloud](https://github.com/hetznercloud/awesome-hcloud) - A curated list of awesome libraries, tools, and integrations for Hetzner Cloud (1 day ago)
+- [stubbi/karpenter-provider-hetzner](https://github.com/stubbi/karpenter-provider-hetzner) - Karpenter cloud provider for Hetzner Cloud (1 day ago)
+- [jangraefen/hcloud-pricing-exporter](https://github.com/jangraefen/hcloud-pricing-exporter) - A prometheus exporter for the current pricing and costs of your HCloud account (1 day ago)
 - [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog) - The architecture catalog for your engineering teams and AI agents. (1 week ago)
 - [Valgorithms/rigmesh](https://github.com/Valgorithms/rigmesh) - OS-agnostic distributed hardware-sharing and remote-control framework built on ReactPHP, DiscordPHP, and modular submodules. (1 week ago)
 - [sadjow/claude-code-nix](https://github.com/sadjow/claude-code-nix) - Always up-to-date Nix package for Claude Code with hourly updates from Anthropic&#39;s native releases (2 weeks ago)
