@@ -93,6 +93,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔨 My recent Pull Requests
 
+- [Repair the release workflow and fix the `zizmor` findings](https://github.com/WyriHaximus/github-action-oci-image-supported-platforms/pull/40) on [WyriHaximus/github-action-oci-image-supported-platforms](https://github.com/WyriHaximus/github-action-oci-image-supported-platforms) (today)
 - [Use the initial tag itself for the first release](https://github.com/WyriHaximus/github-workflows/pull/364) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [Cut off long Helm diffs](https://github.com/WyriHaximus/github-workflows/pull/363) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
 - [Take each S3 artifact from the newest run attempt that has it](https://github.com/WyriHaximus/github-workflows/pull/362) on [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) (today)
@@ -105,7 +106,6 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 - [Add StructArmed through `wyrihaximus/structarmed-config`](https://github.com/WyriHaximus/rectorphp-config/pull/24) on [WyriHaximus/rectorphp-config](https://github.com/WyriHaximus/rectorphp-config) (1 day ago)
 - [Add Structarmed](https://github.com/WyriHaximus/Makefiles/pull/379) on [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) (1 day ago)
 - [Add structarmed for code quality](https://github.com/WyriHaximus/php-test-utilities/pull/1383) on [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) (1 day ago)
-- [Add `boundwize/structarmed` to the toolset](https://github.com/WyriHaximus/php-qa-tooling-wrapper/pull/133) on [WyriHaximus/php-qa-tooling-wrapper](https://github.com/WyriHaximus/php-qa-tooling-wrapper) (1 day ago)
 
 ---
 
