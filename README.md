@@ -75,7 +75,7 @@ All new major package releases will be in PHP 8.4, and most most minor updates w
 
 #### 🔭 Latest releases I've contributed to
 
-- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.2.1](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.2.1), today) - Shared GitHub Actions Workflows
+- [WyriHaximus/github-workflows](https://github.com/WyriHaximus/github-workflows) ([v1.2.2](https://github.com/WyriHaximus/github-workflows/releases/tag/v1.2.2), today) - Shared GitHub Actions Workflows
 - [WyriHaximus/php-test-utilities](https://github.com/WyriHaximus/php-test-utilities) ([16.0.0](https://github.com/WyriHaximus/php-test-utilities/releases/tag/16.0.0), today) - 
 - [WyriHaximus/Makefiles](https://github.com/WyriHaximus/Makefiles) ([0.17.0](https://github.com/WyriHaximus/Makefiles/releases/tag/0.17.0), today) - Makefile building blocks
 - [WyriHaximus/php-phpstan-rules-wrapper](https://github.com/WyriHaximus/php-phpstan-rules-wrapper) ([15.0.0](https://github.com/WyriHaximus/php-phpstan-rules-wrapper/releases/tag/15.0.0), today) - 🌯 PHPStan rules wrapper
